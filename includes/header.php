@@ -31,9 +31,9 @@ $documentTitle = isset($pageTitle) && $pageTitle !== ''
 <header class="site-header">
     <div class="header-container">
 
-        <a href="index.php" class="logo" aria-label="BookNest Library home">
-            <span>BookNest Library</span>
-        </a>
+    <a href="index.php" class="logo">
+    <img src="images/logo.png" alt="BookNest Library Logo">
+    </a>
 
         <button
             type="button"
