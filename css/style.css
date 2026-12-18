@@ -895,4 +895,8 @@ tr:last-child td {
         animation-iteration-count: 1 !important;
     }
   }
-  
+  .logo img {
+    width: 150px;
+    height: auto;
+    display: block;
+  }
